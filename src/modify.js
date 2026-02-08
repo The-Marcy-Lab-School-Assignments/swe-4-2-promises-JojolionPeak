@@ -88,6 +88,7 @@ const readFileSequentially = () => {
 // - It returns an array of results in the SAME ORDER as the input promises
 // - Use .then() to join the parts after Promise.all resolves
 // - Don't forget .catch() for error handling!
+
 const readFilesParallel = () => {
   const promises = [];
   promises.push(
@@ -105,7 +106,6 @@ const readFilesParallel = () => {
     });
 };
 
-readFilesParallel();
 module.exports = {
   getPath,
   readFileSequentially,
